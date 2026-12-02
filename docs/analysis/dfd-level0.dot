@@ -1,0 +1,13 @@
+digraph G {rankdir=LR; graph [bgcolor="white",pad="0.3",nodesep="0.5",ranksep="0.8",label="MediGuard — DFD 0-деңгей",labelloc=t,fontsize=22,fontname="Arial"]; node [fontname="Arial",fontsize=11,style=filled,penwidth=1.3]; edge [fontname="Arial",fontsize=9,arrowsize=.75]; Patient [label="Пациент",shape=box,fillcolor="#DCEEFF"]; Doctor [label="Дәрігер",shape=box,fillcolor="#DCEEFF"]; Admin [label="Әкімші",shape=box,fillcolor="#DCEEFF"]; P1 [label="1.0
+Пайдаланушыны тіркеу
+және авторизациялау",shape=ellipse,fillcolor="#DDF5E5"]; P2 [label="2.0
+Дәрілер үйлесімділігін
+тексеру",shape=ellipse,fillcolor="#DDF5E5"]; P3 [label="3.0
+Дәрілер каталогын
+басқару",shape=ellipse,fillcolor="#DDF5E5"]; P4 [label="4.0
+Тексеру есебін
+қалыптастыру",shape=ellipse,fillcolor="#DDF5E5"]; D1 [label="D1
+Пайдаланушылар",shape=cylinder,fillcolor="#FFF0CC"]; D2 [label="D2
+Дәрілер",shape=cylinder,fillcolor="#FFF0CC"]; D3 [label="D3
+Өзара әсерлер",shape=cylinder,fillcolor="#FFF0CC"]; D4 [label="D4
+Тексеру тарихы",shape=cylinder,fillcolor="#FFF0CC"]; Patient->P1 [label="Тіркелу деректері"]; P1->D1 [label="Пайдаланушы профилі"]; D1->P1 [label="Аккаунт деректері"]; Patient->P2 [label="Дәрілер тізімі"]; D2->P2 [label="Дәрі сипаттамалары"]; D3->P2 [label="Өзара әсер ережелері"]; P2->D4 [label="Тексеру жазбасы"]; P2->Patient [label="Нәтиже және қауіп деңгейі"]; Doctor->P4 [label="Есеп сұранысы"]; D4->P4 [label="Тексеру тарихы"]; P4->Doctor [label="Дәрігерге арналған есеп"]; Admin->P3 [label="Каталогты жаңарту"]; P3->Admin [label="Жаңарту мәртебесі"]; P3->D2 [label="Дәрі деректері"]; P3->D3 [label="Өзара әсер деректері"]; D2->P3 [label="Каталог ақпараты"]; D3->P3 [label="Ереже ақпараты"];}
